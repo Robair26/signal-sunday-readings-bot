@@ -1,0 +1,4 @@
+timezone: "America/Los_Angeles"
+cooldown_days: 14
+first_reminder_pt: "THU 19:00"
+second_reminder_pt: "SAT 12:00"

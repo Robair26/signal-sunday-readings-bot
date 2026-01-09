@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Env / secrets
+.env
+*.env
+
+# Logs
+logs/
+*.log
+
+# Databases / state
+*.db
+data/*.db
+backup/
+state/*.json
+
+# OS files
+.DS_Store

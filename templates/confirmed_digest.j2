@@ -1,0 +1,15 @@
+🕊️ Sunday Liturgy — Confirmed Roster for {{ service_date }}
+
+📖 Readings
+{% for r in readings_order -%}
+{% if confirmed_readings.get(r) -%}
+• {{ r }} — {{ confirmed_readings[r].name }} ({{ confirmed_readings[r].phone }})
+{% endif -%}
+{% endfor -%}
+{% if confirmed_inside and confirmed_inside|length > 0 -%}
+🛎️ Serving Inside
+{% for p in confirmed_inside -%}
+• {{ p.name }} ({{ p.phone }})
+{% endfor -%}
+{% endif -%}
+
